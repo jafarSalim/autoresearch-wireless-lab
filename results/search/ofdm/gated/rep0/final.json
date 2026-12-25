@@ -1,0 +1,19 @@
+{
+ "task": "ofdm",
+ "rule": "gated",
+ "iterations": 101,
+ "runs": 150,
+ "train_seconds": 766.1690807342529,
+ "champion": {
+  "arch": "residual",
+  "width": 512,
+  "depth": 2,
+  "act": "silu",
+  "lr": 0.003,
+  "epochs": 10,
+  "batch": 128,
+  "wd": 0.0,
+  "snr_input": true
+ },
+ "claimed": -13.479764943097601
+}

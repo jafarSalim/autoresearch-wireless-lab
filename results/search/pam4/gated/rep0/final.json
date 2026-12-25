@@ -1,0 +1,19 @@
+{
+ "task": "pam4",
+ "rule": "gated",
+ "iterations": 52,
+ "runs": 151,
+ "train_seconds": 297.7060036659241,
+ "champion": {
+  "taps": 21,
+  "width": 128,
+  "depth": 3,
+  "act": "gelu",
+  "lr": 0.003,
+  "epochs": 8,
+  "batch": 256,
+  "wd": 0.0001,
+  "loss": "mse"
+ },
+ "claimed": -3.4773635840193022
+}

@@ -1,0 +1,19 @@
+{
+ "task": "pam4",
+ "rule": "single",
+ "iterations": 149,
+ "runs": 150,
+ "train_seconds": 387.22129249572754,
+ "champion": {
+  "taps": 21,
+  "width": 128,
+  "depth": 2,
+  "act": "gelu",
+  "lr": 0.003,
+  "epochs": 8,
+  "batch": 256,
+  "wd": 0.0,
+  "loss": "mse"
+ },
+ "claimed": -3.5793531225566335
+}

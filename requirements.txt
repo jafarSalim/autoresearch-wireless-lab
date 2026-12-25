@@ -1,0 +1,6 @@
+torch>=2.2          # CPU build, or the ROCm / CUDA build for a GPU
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8     # figures
+cairocffi>=1.6      # GIFs
+pytest>=8

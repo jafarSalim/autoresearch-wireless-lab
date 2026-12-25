@@ -1,0 +1,21 @@
+{
+ "task": "amc",
+ "rule": "mean3",
+ "iterations": 39,
+ "runs": 120,
+ "train_seconds": 386.05220079421997,
+ "champion": {
+  "channels": 24,
+  "layers": 3,
+  "kernel": 9,
+  "pool": "avg",
+  "act": "gelu",
+  "lr": 0.003,
+  "epochs": 8,
+  "batch": 128,
+  "wd": 1e-05,
+  "dropout": 0.1,
+  "features": "iq+amp+dphase"
+ },
+ "claimed": 37.62777777777777
+}
